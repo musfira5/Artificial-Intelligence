@@ -2,7 +2,10 @@
 
 Run locally:  streamlit run app.py
 """
+
+
 import streamlit as st
+st.write("Secrets keys found:", list(st.secrets.keys()))
 
 from modules import chat, essay, flashcards, planner, quiz, summarizer
 from modules.llm import AVAILABLE_MODELS, get_api_key
